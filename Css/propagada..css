@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap') * {
+    /* css  reset*/
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: "Roboto", "Arial", sans-serif;
+    color: white
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+
+    align-items: center;
+    height: 56px;
+
+    padding: 0 16px;
+
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.left-section img {
+    width: 46%;
+    padding-left: 16px;
+}
+
+.mid-section {
+    display: flex;
+    align-items: center;
+    margin-left: -16px;
+}
+
+.mid-section form {
+    display: flex;
+    height: 40px;
+    width: 628px;
+}
+
+.mid-section input {
+    width: 100%;
+    border-radius: 2px 0 0 2px;
+    padding: 12px;
+    font-size: 1.6rem;
+    border: 1px solid #d3d3d3;
+    border-right: none;
+
+}
+
+.mid-section button {
+    width: 64px;
+    border: 1px solid #d3d3d3;
+    border-radius: 0 2px 0 2px;
+    padding-top: 4px;
+    background-color: #f8f8f8;
+    cursor: pointer;
+
+
+}
+
+.mid-section .mic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.mid-section button:hover {
+    border-color: #c6c6c6;
+    background-color: #f0f0f0;
+}
+
+.right-section a {
+    padding-right: 18px;
+    text-decoration: none;
+    color: black;
+
+}
+
+.content-area {
+    height: 100vh;
+    /* height All the page - height heder */
+    display: flex;
+    background-color: #f9f9f9
+}
+
+
+
+main h3 {
+    padding: 30px;
+
+    color: black;
+    font-size: 32px;
+    font-weight: 600;
+}

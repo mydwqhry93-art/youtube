@@ -1,0 +1,113 @@
+/* إعداد عام */
+body {
+  margin: 0;
+  font-family: "Tajawal", Arial, sans-serif;
+  background-color: #202124;
+  color: #e8eaed;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  text-align: right;
+}
+
+/* الصندوق */
+.login-box {
+  max-width: 400px;
+  margin: auto;
+  background: #2d2f31;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+}
+
+/* اللوجو */
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+  color: #4285F4;
+  margin-bottom: 10px;
+}
+
+/* العناوين */
+h2 {
+  margin: 5px 0 10px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.google {
+  color: #4285F4;
+}
+
+/* الفورم */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #5f6368;
+  border-radius: 5px;
+  background: #202124;
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4285F4;
+}
+
+.link {
+  font-size: 13px;
+  color: #8ab4f8;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #4285F4;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #357ae8;
+}
+
+/* أسفل */
+.create {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #8ab4f8;
+  cursor: pointer;
+}
+
+/* الفوتر */
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+  padding: 15px;
+  color: #999;
+}
+footer a {
+  color: #999;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}

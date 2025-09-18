@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap')
+*{
+    /* css  reset*/
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+}
+body{
+    font-family: "Roboto","Arial",sans-serif;
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+h3,.video-title p{
+  color:white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: center;
+    height: 56px;
+    
+    padding: 0 16px;
+    
+}
+.left-section{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.left-section img{
+    width: 46%;
+    padding-left: 16px;
+}
+.mid-section{
+    display: flex;
+    align-items: center;
+    margin-left:-16px;
+}
+.mid-section form{
+    display: flex;
+    height: 40px;
+    width: 628px;
+}
+.mid-section  input{
+    width: 100%;
+    border-radius: 2px 0 0 2px;
+    padding: 12px;
+    font-size: 1.6rem;
+    border: 1px solid #d3d3d3;
+    border-right: none;
+
+}
+.mid-section button{
+    width: 64px;
+    border: 1px solid #d3d3d3;
+    border-radius: 0 2px 0 2px;
+    padding-top: 4px;
+    background-color: #f8f8f8;
+    cursor:pointer;
+
+
+}
+.mid-section .mic{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+     cursor:pointer;
+}
+.mid-section button:hover{
+    border-color: #c6c6c6;
+    background-color: #f0f0f0;
+}
+.right-section a{
+    padding-right: 18px;
+    text-decoration: none;
+    color: black;
+
+}
+.container {
+  padding: 20px;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-pic img{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.buttons button {
+  background-color: #303030;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.video-list {
+  margin-top: 30px;
+}
+
+.video-card {
+  display: flex;
+  background-color: #1e1e1e;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-thumbnail {
+  width: 200px;
+  height: 120px;
+  background-color: #555;
+}
+
+.video-info {
+  padding: 10px;
+}
+
+.video-title {
+  font-weight: bold;
+}
+
+.video-details {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.playlist-section {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+}
+
+.empty-playlist {
+  text-align: center;
+  color: #888;
+}
